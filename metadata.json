@@ -1,0 +1,6 @@
+{
+  "name": "Neon Air Hockey 3D",
+  "description": "3D Neon Air Hockey tabletop game engineered for 2-player iPad multi-touch and 1P vs AI with anti-tunneling physics and procedural Web Audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
